@@ -73,7 +73,7 @@ runs:
     # `display_report` is deliberately left at its upstream default of
     # "false": it writes Claude-authored content into the GitHub Step Summary
     # and upstream restricts it to trusted input only.
-    - uses: anthropics/claude-code-action@v1.0.183
+    - uses: anthropics/claude-code-action@v1.0.290
       with:
         anthropic_api_key: ${{ inputs.anthropic_api_key }}
         prompt: ${{ inputs.prompt }}
