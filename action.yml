@@ -73,6 +73,12 @@ runs:
     # `display_report` is deliberately left at its upstream default of
     # "false": it writes Claude-authored content into the GitHub Step Summary
     # and upstream restricts it to trusted input only.
+    #
+    # `allow_fork_prs` (upstream default "false") and `restrict_untrusted_prs`
+    # (upstream default "true") are also deliberately left at their defaults
+    # and not passed through. Fork PRs are skipped before checkout, and authors
+    # without write access cannot run code-executing commands. Re-enabling fork
+    # reviews requires a change here, not just a consumer input.
     - uses: anthropics/claude-code-action@v1.0.290
       with:
         anthropic_api_key: ${{ inputs.anthropic_api_key }}
