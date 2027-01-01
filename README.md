@@ -1,4 +1,4 @@
-# claude
+# p6m7g8-actions/p6-code-review
 
 Composite GitHub Action wrapping
 [`anthropics/claude-code-action`](https://github.com/anthropics/claude-code-action)
@@ -38,7 +38,7 @@ Overall: patch is correct
 Findings (total): 0
 ```
 
-[`p6m7g8-actions/ai-adjudicator`](https://github.com/p6m7g8-actions/ai-adjudicator)
+[`p6m7g8-actions/p6-gh-review-adjudicate`](https://github.com/p6m7g8-actions/p6-gh-review-adjudicate)
 matches these strings literally when it reads a review comment, so the wording,
 order, and position are load-bearing:
 
